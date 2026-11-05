@@ -1,0 +1,12 @@
+{
+  "available_episodes": 201,
+  "available_groups_from_task_id": 201,
+  "dataset": "Tau2",
+  "full_delta_auroc": -0.008878410914927803,
+  "full_delta_tps": 5.67165615343278,
+  "grouping_note": "Each of the 201 complete episodes has a distinct domain-qualified task_id; task and episode resampling units coincide.",
+  "inferential_conclusion": "TPS CI lies above zero and the AUROC CI lies entirely within [-0.05, 0.05]",
+  "inner_bootstrap_reps": 300,
+  "outer_reps": 300,
+  "qualitative_conclusion": "delta_tps > 0 and abs(delta_auroc) <= 0.05"
+}

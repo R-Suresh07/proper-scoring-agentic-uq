@@ -1,0 +1,9 @@
+{
+  "base_minus_raw": 5.663922390278633,
+  "base_rate": -0.6865859503913592,
+  "passed": true,
+  "platt": -0.6788521872372123,
+  "platt_minus_base": 0.0077337631541468665,
+  "raw": -6.350508340669992,
+  "required_base_minus_raw": 2.0
+}

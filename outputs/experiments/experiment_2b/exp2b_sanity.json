@@ -1,0 +1,15 @@
+{
+  "constant_rank_metrics": {
+    "auprc": 0.6756337476046648,
+    "aurc": 0.48054639110230457,
+    "auroc": 0.620284911717496
+  },
+  "construction": "AUROC/AUPRC/AURC computed once from raw r_i; Phi(g(F)) != g(Phi(F)).",
+  "empirical_platt_log": -0.6788521872372123,
+  "exp2a_platt_log": -0.6788521872372123,
+  "exp2a_raw_log": -6.350508340669992,
+  "gap_exp2a": 5.67165615343278,
+  "gap_exp2b": 5.67165615343278,
+  "identity_log": -6.350508340669992,
+  "passed": true
+}

@@ -1,0 +1,13 @@
+{
+  "available_censored": 145,
+  "available_complete": 163,
+  "dataset": "WebShop",
+  "full_censored_aware_tps": -0.6569568163687403,
+  "full_complete_only_tps": -0.8155887371318424,
+  "full_delta_censoring": 0.15863192076310217,
+  "inferential_conclusion": "delta-censoring CI lies above zero",
+  "inner_bootstrap_reps": 300,
+  "outer_reps": 300,
+  "qualitative_conclusion": "delta_censoring > 0",
+  "subsampling": "completed and administratively censored trajectories sampled separately while preserving the full-data censoring ratio"
+}

@@ -1,0 +1,30 @@
+dataset:
+  name: tau2
+  benchmark_name: tau2
+  domain: all
+  task_split_name: base
+  n_tasks: 90
+  seed: 42
+model:
+  name: openai/gpt-oss-20b
+  provider_order:
+  - nextbit
+  temperature: 0.2
+  max_completion_tokens: 64000
+  top_p: 1.0
+  logprobs: true
+  top_logprobs: 5
+agent:
+  mode: react_tau2
+  max_steps: 24
+  prompt_template: prompts/react_tau2_system.txt
+  prompt_template_version: v1
+  max_repair_attempts: 2
+tau2:
+  max_env_steps: 120
+  user_llm: openrouter/qwen/qwen-2.5-7b-instruct
+output:
+  trace_dir: outputs/traces/oss20b
+  trace_filename: react_tau2_all_oss_20b.jsonl
+  reset_file_on_start: true
+  format: jsonl

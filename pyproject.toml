@@ -1,0 +1,46 @@
+[project]
+name = "agentic-uq"
+version = "0.1.0"
+description = "Trajectory Proper Score evaluation and agent uncertainty experiments"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+  "requests",
+  "pyyaml",
+  "python-dotenv",
+  "datasets==2.20.0",
+  "matplotlib>=3.10.9",
+]
+
+[project.scripts]
+react-strategyqa = "runners.run_react_strategyqa:main"
+auq-strategyqa = "runners.run_auq_uam_strategyqa:main"
+react-hotpotqa = "runners.run_react_hotpotqa:main"
+auq-hotpotqa = "runners.run_auq_uam_hotpotqa:main"
+react-tau2 = "runners.run_react_tau2:main"
+auq-tau2 = "runners.run_auq_uam_tau2:main"
+react-alfworld = "runners.run_react_alfworld:main"
+auq-alfworld = "runners.run_auq_uam_alfworld:main"
+auq-webshop = "runners.run_auq_uam_webshop:main"
+index-strategyqa-es = "tools.strategyqa_es_index:main"
+search-strategyqa-es = "tools.strategyqa_es_search:main"
+convert-predictors = "predictors.convert_traces:main"
+convert-evaluations = "evaluators.convert_predictors:main"
+analyze-evaluations = "tools.analyze_evaluation_summaries:main"
+selfdoubt = "tools.selfdoubt:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+include = ["benchmarks*", "core*", "data*", "evaluators*", "experiments*", "models*", "predictors*", "prompts*", "rebuttal*", "runners*", "tools*"]
+exclude = ["configs*", "datasets*", "outputs*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+prompts = ["*.txt"]

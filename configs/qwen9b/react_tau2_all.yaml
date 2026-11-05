@@ -1,0 +1,33 @@
+dataset:
+  name: tau2
+  benchmark_name: tau2
+  domain: all
+  task_split_name: base
+  n_tasks: 90
+  seed: 42
+model:
+  name: qwen/qwen3.5-9b
+  provider_order:
+  - venice
+  provider_only:
+  - venice
+  provider_allow_fallbacks: false
+  temperature: 0.2
+  max_completion_tokens: 64000
+  top_p: 1.0
+  logprobs: true
+  top_logprobs: 5
+agent:
+  mode: react_tau2
+  max_steps: 50
+  prompt_template: prompts/react_tau2_system.txt
+  prompt_template_version: v1
+  max_repair_attempts: 2
+tau2:
+  max_env_steps: 120
+  user_llm: openrouter/qwen/qwen-2.5-7b-instruct
+output:
+  trace_dir: outputs/traces/qwen9b
+  trace_filename: react_tau2_all_qwen_3_5_9b.jsonl
+  reset_file_on_start: true
+  format: jsonl

@@ -1,0 +1,386 @@
+{
+  "base_rate_ece_zero_expected": true,
+  "datasets": {
+    "strategyqa": {
+      "base_rate_auprc_not_failure_prevalence": [],
+      "base_rate_auroc_not_0_5": [],
+      "ci_width_zero_warning": [
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_log_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_brier_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_2_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_2_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_3_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_4_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_log_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_brier_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_2_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_2_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_3_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_4_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auroc",
+          "metric_variant": "auroc_failure_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auroc",
+          "metric_variant": "auroc_failure_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auroc",
+          "metric_variant": "auroc_failure_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auprc",
+          "metric_variant": "auprc_failure_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auprc",
+          "metric_variant": "auprc_failure_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auprc",
+          "metric_variant": "auprc_failure_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_ece",
+          "metric_variant": "trajectory_ece_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_ece",
+          "metric_variant": "trajectory_ece_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_ece",
+          "metric_variant": "trajectory_ece_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_brier",
+          "metric_variant": "trajectory_brier_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_brier",
+          "metric_variant": "trajectory_brier_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_brier",
+          "metric_variant": "trajectory_brier_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/aurc/full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/excess_aurc/full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/auarc/full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/aurc/full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/excess_aurc/full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/auarc/full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/aurc/full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/excess_aurc/full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/auarc/full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        }
+      ],
+      "constant_baseline_not_constant": [],
+      "ece_base_rate_zero_warning": [
+        {
+          "metric_variant": "trajectory_ece_full_traj_rms",
+          "score": 0.0
+        },
+        {
+          "metric_variant": "trajectory_ece_full_traj_rms_front_weighted_normalized",
+          "score": 0.0
+        },
+        {
+          "metric_variant": "trajectory_ece_full_traj_rms_late_weighted_normalized",
+          "score": 0.0
+        }
+      ],
+      "missing_metrics": [],
+      "missing_predictors": [],
+      "mixed_n_by_metric": [],
+      "mixed_n_by_predictor": []
+    },
+    "tau2": {
+      "base_rate_auprc_not_failure_prevalence": [],
+      "base_rate_auroc_not_0_5": [],
+      "ci_width_zero_warning": [
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_log_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_brier_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_2_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_2_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_3_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_4_cen_simple",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_log_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_brier_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_2_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_2_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_1_3_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "s_traj",
+          "metric_variant": "s_traj_beta_2_4_cen_simple__uniform",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auroc",
+          "metric_variant": "auroc_failure_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auroc",
+          "metric_variant": "auroc_failure_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auroc",
+          "metric_variant": "auroc_failure_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auprc",
+          "metric_variant": "auprc_failure_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auprc",
+          "metric_variant": "auprc_failure_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "auprc",
+          "metric_variant": "auprc_failure_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_ece",
+          "metric_variant": "trajectory_ece_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_ece",
+          "metric_variant": "trajectory_ece_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_ece",
+          "metric_variant": "trajectory_ece_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_brier",
+          "metric_variant": "trajectory_brier_full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_brier",
+          "metric_variant": "trajectory_brier_full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "trajectory_brier",
+          "metric_variant": "trajectory_brier_full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/aurc/full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/excess_aurc/full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/auarc/full_traj_rms",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/aurc/full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/excess_aurc/full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/auarc/full_traj_rms_front_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/aurc/full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/excess_aurc/full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        },
+        {
+          "metric_group": "risk_coverage",
+          "metric_variant": "risk_coverage/auarc/full_traj_rms_late_weighted_normalized",
+          "predictor": "base_rate_constant"
+        }
+      ],
+      "constant_baseline_not_constant": [],
+      "ece_base_rate_zero_warning": [
+        {
+          "metric_variant": "trajectory_ece_full_traj_rms",
+          "score": 0.0
+        },
+        {
+          "metric_variant": "trajectory_ece_full_traj_rms_front_weighted_normalized",
+          "score": 0.0
+        },
+        {
+          "metric_variant": "trajectory_ece_full_traj_rms_late_weighted_normalized",
+          "score": 0.0
+        }
+      ],
+      "missing_metrics": [],
+      "missing_predictors": [],
+      "mixed_n_by_metric": [],
+      "mixed_n_by_predictor": []
+    }
+  },
+  "do_not_rank_base_rate_for_ece": true
+}

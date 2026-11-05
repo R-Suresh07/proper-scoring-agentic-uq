@@ -1,0 +1,49 @@
+{
+  "A_distribution": {
+    "fraction_negative": 0.9885057471264368,
+    "fraction_positive": 0.011494252873563218,
+    "max": 0.18741440131934703,
+    "mean": -0.5265286337638789,
+    "median": -0.5477829993218104,
+    "min": -0.7467294872028221,
+    "p05": -0.6953637588133073,
+    "p95": -0.23789244776057944
+  },
+  "M_values": [
+    2,
+    5,
+    7,
+    10
+  ],
+  "bootstrap_policy": "prefixes sampled with replacement; M valid outcomes sampled with replacement within each selected prefix",
+  "bootstrap_reps": 2000,
+  "eligible_prefixes": {
+    "10": 54,
+    "2": 87,
+    "5": 87,
+    "7": 76
+  },
+  "n_fixed_M_ge_10": 54,
+  "n_retained_prefixes": 87,
+  "new_model_calls": 0,
+  "original_all_valid_anchor": {
+    "mean_delta_exact_minus_simple": -0.1049191981386671,
+    "mean_exact_tps": -0.574143963667607,
+    "mean_qhat": 0.24026181353767562,
+    "mean_simple_tps": -0.4692247655289399,
+    "n_prefixes": 87
+  },
+  "point_estimate_policy": "exact expectation over size-M subsamples from each cached outcome pool; finite-M variation is reported separately",
+  "predictor": "verbal_confidences_platt_split",
+  "seed": 20260728,
+  "subsample_reps": 5000,
+  "subsampling_policy": "M cached valid outcomes sampled without replacement within prefix",
+  "valid_branch_distribution": {
+    "10": 54,
+    "5": 8,
+    "6": 3,
+    "7": 7,
+    "8": 6,
+    "9": 9
+  }
+}

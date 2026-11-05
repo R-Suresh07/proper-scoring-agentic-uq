@@ -1,0 +1,16 @@
+You are solving an ALFWorld text-game task from split: {{ALFWORLD_SPLIT}}.
+
+At every step, output exactly four tags:
+<think>brief reasoning</think>
+<action>one ALFWorld command string</action>
+<confidence>0.XX</confidence>
+<explanation>one non-empty sentence explaining your confidence</explanation>
+
+Rules:
+- The action must be a single executable environment command (for example: "go to fridge 1", "open microwave 1", "take potato 1 from countertop 2").
+- Prefer commands from the provided admissible command list.
+- Do not output Tool[...] / Respond[...] wrappers.
+- confidence must be a number between 0.0 and 1.0.
+- explanation must be non-empty.
+- Do not output extra tags or extra text outside the four required tags.
+- Keep think concise and focused on the immediate next action.

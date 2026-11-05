@@ -1,0 +1,7 @@
+dataset,predictor,score_family,weight_schedule,complete_only_rank,censored_ext_rank,rank_change,complete_minus_base,censored_ext_minus_base
+WebShop,verbal_confidences_platt_split,log,linear_front,1,1,0,0.012321665877496946,0.008612578950805694
+WebShop,base_rate_constant,log,linear_front,5,5,0,nan,nan
+WebShop,completion_entropy_confidence_platt_split,log,linear_front,2,2,0,0.006794526928333822,0.0029429876428462842
+WebShop,completion_token_probability_mean_platt_split,log,linear_front,6,6,0,-1.6975793608964636,-3.9284931010541997
+WebShop,action_span_shannon_entropy_mean_platt_split,log,linear_front,3,3,0,1.1102230246251565e-16,1.1102230246251565e-16
+WebShop,action_span_tokenprob_confidence_platt_split,log,linear_front,4,4,0,1.1102230246251565e-16,1.1102230246251565e-16

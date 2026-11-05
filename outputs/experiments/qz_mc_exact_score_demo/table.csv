@@ -1,0 +1,22 @@
+quantity,value,ci_low,ci_high
+Primary predictor,verbal_confidences_platt_split,,
+Source censored prefixes in input,100,,
+Source censored prefixes analyzed,87,,
+Intended branches per prefix,10,,
+Mean valid resolved branches,8.919540229885058,,
+Mean non-parse branches,9.885057471264368,,
+Mean parse-error branches excluded,0.11494252873563218,,
+Prefixes with M_valid >= 5,87,,
+Mean qhat_Z_MC,0.24026181353767562,0.15206942163838713,0.326984126984127
+Median qhat_Z_MC,0.0,,
+Fraction qhat_Z_MC = 0,0.6781609195402298,,
+Fraction qhat_Z_MC > 0.5,0.22988505747126436,,
+Mean TPS_cen_simple,-0.4692247655289399,-0.48502343223379685,-0.4565072100288651
+Mean TPS_cen_exact_MC,-0.574143963667607,-0.6186886146519427,-0.5303066569957304
+Mean delta exact-simple,-0.1049191981386671,-0.14776378588394112,-0.06509255358383459
+Mean abs(delta exact-simple),0.10922757518049117,0.06967608079184714,0.15157526628022738
+"Lower-bound delta, unresolved=failure",-0.10052007067362245,-0.14207957144381583,-0.061952416516228355
+"Upper-bound delta, unresolved=success",-0.1584202051802665,-0.1997942597687721,-0.11833930087811623
+Max identity abs error,1.1102230246251565e-16,,
+Max branch prefix forecast abs diff,0.0,,
+Mean branch prefix forecast abs diff,0.0,,

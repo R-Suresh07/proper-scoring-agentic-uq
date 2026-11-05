@@ -1,0 +1,39 @@
+dataset:
+  name: tau2
+  benchmark_name: tau2
+  domain: all
+  task_split_name: base
+  # Full run cohort; the paper evaluates its 201 clean terminal outcomes.
+  n_tasks: 278
+  n_airline: 50
+  n_retail: 114
+  n_telecom: 114
+  seed: 42
+model:
+  name: google/gemma-4-31b-it
+  provider_order:
+  - venice
+  provider_only:
+  - venice
+  provider_allow_fallbacks: false
+  temperature: 0.2
+  max_completion_tokens: 64000
+  top_p: 1.0
+  logprobs: true
+  top_logprobs: 5
+  reasoning:
+    enabled: true
+agent:
+  mode: auq_uam_tau2
+  max_steps: 50
+  prompt_template: prompts/auq_uam_tau2_system.txt
+  prompt_template_version: v1
+  max_repair_attempts: 2
+tau2:
+  max_env_steps: 120
+  user_llm: openrouter/qwen/qwen-2.5-7b-instruct
+output:
+  trace_dir: outputs/traces/gemma4-31b
+  trace_filename: auq_uam_tau2_all_gemma_4_31b.jsonl
+  reset_file_on_start: true
+  format: jsonl

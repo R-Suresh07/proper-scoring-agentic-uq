@@ -1,0 +1,40 @@
+{
+  "experiment": "experiment_3_stage2",
+  "dataset": "WebShop",
+  "stop_counts_in_input": {
+    "benchmark_terminated": 163,
+    "max_steps": 145
+  },
+  "parse_error_policy": "Parse-error terminations are excluded from the main analysis because they are informative censoring; this predictor file may already be pre-excluded.",
+  "primary_predictor": "verbal_confidences_platt_split",
+  "primary_score_family": "log",
+  "primary_weight_schedule": "linear_front",
+  "n_completed": 163,
+  "n_censored": 145,
+  "n_usable": 308,
+  "censoring_rate": 0.4707792207792208,
+  "complete_only_log": -0.8155887371318424,
+  "censored_ext_log": -0.6569568163687403,
+  "delta_practice_log": 0.15863192076310217,
+  "delta_practice_log_CI": [
+    0.1334444115301089,
+    0.187915630006991
+  ],
+  "selection_bias_diagnostic": {
+    "dataset": "WebShop",
+    "predictor": "verbal_confidences_platt_split",
+    "weight_schedule": "linear_front",
+    "n_completed": 163,
+    "n_censored": 145,
+    "n_usable": 308,
+    "censoring_rate": 0.4707792207792208,
+    "completed_base_success_rate": 0.7239263803680982,
+    "mean_T_completed": 9.877300613496933,
+    "mean_z_censored": 30.0,
+    "mean_F_completed": 0.3835800289620319,
+    "mean_F_censored": 0.3767533651734629,
+    "delta_length_censored_minus_completed": 20.122699386503065,
+    "delta_F_censored_minus_completed": -0.0068266637885689985,
+    "parse_error_policy": "excluded_as_informative_censoring_or_pre_excluded_from_predictor_file"
+  }
+}

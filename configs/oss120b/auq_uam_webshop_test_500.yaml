@@ -1,0 +1,38 @@
+dataset:
+  name: webshop
+  benchmark_name: webshop
+  split_name: test
+  fixed_eval_subset_size: 500
+  n_tasks: 500
+  seed: 42
+
+model:
+  name: openai/gpt-oss-120b
+  provider_order:
+  - nextbit
+  temperature: 0.2
+  max_completion_tokens: 64000
+  top_p: 1.0
+  logprobs: true
+  top_logprobs: 5
+
+agent:
+  mode: auq_uam_webshop
+  max_steps: 15
+  prompt_template: prompts/auq_uam_webshop_system.txt
+  prompt_template_version: v1
+  max_repair_attempts: 2
+
+webshop:
+  observation_mode: text
+  human_goals: false
+  num_products: 1000
+  show_attrs: false
+  clickables_limit: 40
+  session_prefix: auq_webshop_
+
+output:
+  trace_dir: outputs/traces/oss120b
+  trace_filename: auq_uam_webshop_test_500_oss_120b.jsonl
+  reset_file_on_start: true
+  format: jsonl

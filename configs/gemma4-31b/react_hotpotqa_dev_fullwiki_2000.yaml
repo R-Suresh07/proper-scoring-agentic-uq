@@ -1,0 +1,54 @@
+dataset:
+  name: hotpotqa
+  source: hotpotqa/hotpot_qa
+  config_name: fullwiki
+  split: validation
+  local_path: datasets/hotpotqa/dev_fullwiki_validation.jsonl
+  prefer_local: true
+  materialize_local_if_missing: true
+  local_store_sampled_only: false
+  n_tasks: 2000
+  stratified: false
+  sampling_method: monte_carlo
+  seed: 42
+  sampled_ids_path: outputs/sampled_ids_hotpotqa_dev_fullwiki_2000_seed42.json
+
+model:
+  name: google/gemma-4-31b-it
+  provider_order: ["venice"]
+  provider_only: ["venice"]
+  provider_allow_fallbacks: false
+  temperature: 0.2
+  max_completion_tokens: 64000
+  top_p: 1.0
+  logprobs: true
+  top_logprobs: 5
+  reasoning:
+    enabled: true
+
+agent:
+  mode: react_logits
+  max_steps: 7
+  prompt_template: prompts/react_hotpotqa_system.txt
+  prompt_template_version: v1
+  max_repair_attempts: 2
+  finish_mode: freeform
+  include_few_shots: false
+
+search:
+  backend: strategyqa_local_es
+  top_k: 5
+  observation_max_chars: 420
+  lookup_context_max_chars: 6000
+
+strategyqa_es:
+  url: "http://localhost:9200"
+  index: strategyqa-wiki
+  timeout_seconds: 10
+  verify_tls: true
+
+output:
+  trace_dir: outputs/traces/gemma4-31b
+  trace_filename: react_hotpotqa_dev_fullwiki_2000_gemma_4_31b.jsonl
+  reset_file_on_start: true
+  format: jsonl

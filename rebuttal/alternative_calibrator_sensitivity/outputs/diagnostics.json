@@ -1,0 +1,157 @@
+{
+  "bootstrap_reps": 1000,
+  "bootstrap_unit": "group",
+  "calibrators": {
+    "beta": [
+      {
+        "coefficient_log_p": 0.215154145767707,
+        "coefficient_neg_log_one_minus_p": 0.07777789799952642,
+        "converged": true,
+        "feature_means": [
+          -0.010236185406951146,
+          11.883770865388142
+        ],
+        "feature_stds": [
+          0.0232616821357556,
+          4.163978202819908
+        ],
+        "heldout_fold": 0,
+        "heldout_success_rate": 0.44554455445544555,
+        "intercept": -0.24964986790871793,
+        "iterations": 6,
+        "l2_slopes": 1.0,
+        "max_heldout_probability": 0.4703101821397831,
+        "min_heldout_probability": 0.08235250552507155,
+        "monotone": true,
+        "n_heldout_episodes": 101,
+        "n_heldout_groups": 101,
+        "n_train_episodes": 100,
+        "n_train_groups": 100,
+        "train_success_rate": 0.44
+      },
+      {
+        "coefficient_log_p": 0.0,
+        "coefficient_neg_log_one_minus_p": 0.22142120156842932,
+        "converged": true,
+        "feature_means": [
+          -0.01172733169479936,
+          11.833002410853565
+        ],
+        "feature_stds": [
+          0.028348326811490875,
+          4.224917266962806
+        ],
+        "heldout_fold": 1,
+        "heldout_success_rate": 0.44,
+        "intercept": -0.22274617947805186,
+        "iterations": 5,
+        "l2_slopes": 1.0,
+        "max_heldout_probability": 0.4703234027931493,
+        "min_heldout_probability": 0.32690426514595755,
+        "monotone": true,
+        "n_heldout_episodes": 100,
+        "n_heldout_groups": 100,
+        "n_train_episodes": 101,
+        "n_train_groups": 101,
+        "train_success_rate": 0.44554455445544555
+      }
+    ],
+    "isotonic": [
+      {
+        "fitted_values": [
+          0.14835138629648706,
+          0.31649124350818214,
+          0.4709313557691756
+        ],
+        "heldout_fold": 0,
+        "heldout_success_rate": 0.44554455445544555,
+        "max_heldout_probability": 0.4709313557691756,
+        "min_heldout_probability": 0.14835138629648706,
+        "n_fitted_levels": 3,
+        "n_heldout_episodes": 101,
+        "n_heldout_groups": 101,
+        "n_thresholds": 3,
+        "n_train_episodes": 100,
+        "n_train_groups": 100,
+        "out_of_bounds": "clip",
+        "thresholds": [
+          0.9,
+          0.95,
+          0.999999
+        ],
+        "train_success_rate": 0.44
+      },
+      {
+        "fitted_values": [
+          0.3231178658004305,
+          0.3231178658004305,
+          0.3231178658004305,
+          0.4725301629340056
+        ],
+        "heldout_fold": 1,
+        "heldout_success_rate": 0.44,
+        "max_heldout_probability": 0.4725301629340056,
+        "min_heldout_probability": 0.3231178658004305,
+        "n_fitted_levels": 2,
+        "n_heldout_episodes": 100,
+        "n_heldout_groups": 100,
+        "n_thresholds": 4,
+        "n_train_episodes": 101,
+        "n_train_groups": 101,
+        "out_of_bounds": "clip",
+        "thresholds": [
+          0.8,
+          0.9,
+          0.95,
+          0.999999
+        ],
+        "train_success_rate": 0.44554455445544555
+      }
+    ],
+    "platt": [
+      {
+        "feature_mean": 11.873534679981189,
+        "feature_std": 4.186203098282431,
+        "heldout_fold": 0,
+        "heldout_success_rate": 0.44554455445544555,
+        "intercept": -0.2476670078389018,
+        "l2_slopes": 1.0,
+        "max_heldout_probability": 0.46872652527982855,
+        "min_heldout_probability": 0.28726283123185536,
+        "monotone_fallback": false,
+        "n_heldout_episodes": 101,
+        "n_heldout_groups": 101,
+        "n_train_episodes": 100,
+        "n_train_groups": 100,
+        "slope": 0.26387130035134804,
+        "train_success_rate": 0.44
+      },
+      {
+        "feature_mean": 11.821275079158767,
+        "feature_std": 4.250323647648621,
+        "heldout_fold": 1,
+        "heldout_success_rate": 0.44,
+        "intercept": -0.2227412074932217,
+        "l2_slopes": 1.0,
+        "max_heldout_probability": 0.4703068933745977,
+        "min_heldout_probability": 0.32655393859220216,
+        "monotone_fallback": false,
+        "n_heldout_episodes": 100,
+        "n_heldout_groups": 100,
+        "n_train_episodes": 101,
+        "n_train_groups": 101,
+        "slope": 0.22129105650610287,
+        "train_success_rate": 0.44554455445544555
+      }
+    ]
+  },
+  "fold_group_overlap": 0,
+  "group_field": "episode_id",
+  "group_map": null,
+  "groups_are_unique_per_episode": true,
+  "input": "outputs/traces/gemma4-31b/auq_uam_tau2_all_gemma_4_31b.predictors.jsonl",
+  "n_episodes": 201,
+  "n_groups": 201,
+  "predictor": "verbal_confidences_raw",
+  "seed": 24680
+}

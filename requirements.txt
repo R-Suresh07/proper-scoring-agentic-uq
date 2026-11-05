@@ -1,0 +1,5 @@
+requests
+pyyaml
+python-dotenv
+datasets==2.20.0
+matplotlib>=3.10.9

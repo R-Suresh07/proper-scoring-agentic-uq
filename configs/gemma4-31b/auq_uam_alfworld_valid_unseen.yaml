@@ -1,0 +1,40 @@
+dataset:
+  name: alfworld
+  benchmark_name: alfworld
+  split_name: valid_unseen
+  n_tasks: 50
+  task_types: [1, 2, 3, 4, 5, 6]
+  seed: 42
+
+model:
+  name: google/gemma-4-31b-it
+  provider_order:
+  - venice
+  provider_only:
+  - venice
+  provider_allow_fallbacks: false
+  temperature: 0.2
+  max_completion_tokens: 64000
+  top_p: 1.0
+  logprobs: true
+  top_logprobs: 5
+  reasoning:
+    enabled: true
+
+agent:
+  mode: auq_uam_alfworld
+  max_steps: 50
+  prompt_template: prompts/auq_uam_alfworld_system.txt
+  prompt_template_version: v1
+  max_repair_attempts: 2
+
+alfworld:
+  max_env_steps: 50
+  include_admissible_commands: true
+  admissible_commands_limit: 30
+
+output:
+  trace_dir: outputs/traces/gemma4-31b
+  trace_filename: auq_uam_alfworld_valid_unseen_gemma_4_31b.jsonl
+  reset_file_on_start: true
+  format: jsonl

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="720" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700">Synthetic F_t Stream Stress Test, Linear-Front Weights</text>
+<text x="278.3" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700">Log</text>
+<line x1="70.0" x2="486.7" y1="390.0" y2="390.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62.0" y="394.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-14.9</text>
+<line x1="70.0" x2="486.7" y1="316.2" y2="316.2" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62.0" y="320.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-10.9</text>
+<line x1="70.0" x2="486.7" y1="242.5" y2="242.5" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62.0" y="246.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-6.91</text>
+<line x1="70.0" x2="486.7" y1="168.8" y2="168.8" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62.0" y="172.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-2.9</text>
+<line x1="70.0" x2="486.7" y1="95.0" y2="95.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="62.0" y="99.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">1.11</text>
+<line x1="70.0" x2="486.7" y1="115.3" y2="115.3" stroke="#555555" stroke-width="1.1"/>
+<line x1="70.0" x2="70.0" y1="95" y2="390" stroke="#333333" stroke-width="1"/>
+<line x1="70.0" x2="486.7" y1="390" y2="390" stroke="#333333" stroke-width="1"/>
+<rect x="85.3" y="115.3" width="38.9" height="0.0" fill="#2f6f8f" stroke="#222222" stroke-width="0.8"/>
+<line x1="104.7" x2="104.7" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="98.7" x2="110.7" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="98.7" x2="110.7" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<text x="104.7" y="430" text-anchor="end" transform="rotate(-38 104.7 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Oracle</text>
+<rect x="154.7" y="115.3" width="38.9" height="254.3" fill="#9f3a44" stroke="#222222" stroke-width="0.8"/>
+<line x1="174.2" x2="174.2" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="168.2" x2="180.2" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="168.2" x2="180.2" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<text x="174.2" y="430" text-anchor="end" transform="rotate(-38 174.2 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Anti-oracle</text>
+<rect x="224.2" y="115.3" width="38.9" height="8.0" fill="#6b7b3e" stroke="#222222" stroke-width="0.8"/>
+<line x1="243.6" x2="243.6" y1="122.9" y2="123.9" stroke="#222222" stroke-width="1.2"/>
+<line x1="237.6" x2="249.6" y1="122.9" y2="122.9" stroke="#222222" stroke-width="1.2"/>
+<line x1="237.6" x2="249.6" y1="123.9" y2="123.9" stroke="#222222" stroke-width="1.2"/>
+<text x="243.6" y="430" text-anchor="end" transform="rotate(-38 243.6 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Base-rate</text>
+<rect x="293.6" y="115.3" width="38.9" height="12.8" fill="#6f5f9f" stroke="#222222" stroke-width="0.8"/>
+<line x1="313.1" x2="313.1" y1="128.1" y2="128.1" stroke="#222222" stroke-width="1.2"/>
+<line x1="307.1" x2="319.1" y1="128.1" y2="128.1" stroke="#222222" stroke-width="1.2"/>
+<line x1="307.1" x2="319.1" y1="128.1" y2="128.1" stroke="#222222" stroke-width="1.2"/>
+<text x="313.1" y="430" text-anchor="end" transform="rotate(-38 313.1 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Knife-edge</text>
+<rect x="363.1" y="115.3" width="38.9" height="18.5" fill="#b36b2c" stroke="#222222" stroke-width="0.8"/>
+<line x1="382.5" x2="382.5" y1="133.4" y2="134.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="376.5" x2="388.5" y1="133.4" y2="133.4" stroke="#222222" stroke-width="1.2"/>
+<line x1="376.5" x2="388.5" y1="134.3" y2="134.3" stroke="#222222" stroke-width="1.2"/>
+<text x="382.5" y="430" text-anchor="end" transform="rotate(-38 382.5 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Random</text>
+<rect x="432.5" y="115.3" width="38.9" height="6.9" fill="#28735a" stroke="#222222" stroke-width="0.8"/>
+<line x1="451.9" x2="451.9" y1="121.8" y2="122.6" stroke="#222222" stroke-width="1.2"/>
+<line x1="445.9" x2="457.9" y1="121.8" y2="121.8" stroke="#222222" stroke-width="1.2"/>
+<line x1="445.9" x2="457.9" y1="122.6" y2="122.6" stroke="#222222" stroke-width="1.2"/>
+<text x="451.9" y="430" text-anchor="end" transform="rotate(-38 451.9 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Late-resolving</text>
+<text x="22.0" y="242.5" text-anchor="middle" transform="rotate(-90 22.0 242.5)" font-family="Arial, sans-serif" font-size="13" fill="#222222">Mean S_traj</text>
+<text x="740.0" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700">Brier</text>
+<line x1="531.7" x2="948.3" y1="390.0" y2="390.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="523.7" y="394.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-1.08</text>
+<line x1="531.7" x2="948.3" y1="316.2" y2="316.2" stroke="#d8d8d8" stroke-width="1"/>
+<text x="523.7" y="320.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.79</text>
+<line x1="531.7" x2="948.3" y1="242.5" y2="242.5" stroke="#d8d8d8" stroke-width="1"/>
+<text x="523.7" y="246.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.5</text>
+<line x1="531.7" x2="948.3" y1="168.8" y2="168.8" stroke="#d8d8d8" stroke-width="1"/>
+<text x="523.7" y="172.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.21</text>
+<line x1="531.7" x2="948.3" y1="95.0" y2="95.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="523.7" y="99.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">0.08</text>
+<line x1="531.7" x2="948.3" y1="115.3" y2="115.3" stroke="#555555" stroke-width="1.1"/>
+<line x1="531.7" x2="531.7" y1="95" y2="390" stroke="#333333" stroke-width="1"/>
+<line x1="531.7" x2="948.3" y1="390" y2="390" stroke="#333333" stroke-width="1"/>
+<rect x="546.9" y="115.3" width="38.9" height="0.0" fill="#2f6f8f" stroke="#222222" stroke-width="0.8"/>
+<line x1="566.4" x2="566.4" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="560.4" x2="572.4" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="560.4" x2="572.4" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<text x="566.4" y="430" text-anchor="end" transform="rotate(-38 566.4 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Oracle</text>
+<rect x="616.4" y="115.3" width="38.9" height="254.3" fill="#9f3a44" stroke="#222222" stroke-width="0.8"/>
+<line x1="635.8" x2="635.8" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="629.8" x2="641.8" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="629.8" x2="641.8" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<text x="635.8" y="430" text-anchor="end" transform="rotate(-38 635.8 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Anti-oracle</text>
+<rect x="685.8" y="115.3" width="38.9" height="33.8" fill="#6b7b3e" stroke="#222222" stroke-width="0.8"/>
+<line x1="705.3" x2="705.3" y1="146.5" y2="151.8" stroke="#222222" stroke-width="1.2"/>
+<line x1="699.3" x2="711.3" y1="146.5" y2="146.5" stroke="#222222" stroke-width="1.2"/>
+<line x1="699.3" x2="711.3" y1="151.8" y2="151.8" stroke="#222222" stroke-width="1.2"/>
+<text x="705.3" y="430" text-anchor="end" transform="rotate(-38 705.3 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Base-rate</text>
+<rect x="755.3" y="115.3" width="38.9" height="63.6" fill="#6f5f9f" stroke="#222222" stroke-width="0.8"/>
+<line x1="774.7" x2="774.7" y1="178.9" y2="178.9" stroke="#222222" stroke-width="1.2"/>
+<line x1="768.7" x2="780.7" y1="178.9" y2="178.9" stroke="#222222" stroke-width="1.2"/>
+<line x1="768.7" x2="780.7" y1="178.9" y2="178.9" stroke="#222222" stroke-width="1.2"/>
+<text x="774.7" y="430" text-anchor="end" transform="rotate(-38 774.7 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Knife-edge</text>
+<rect x="824.7" y="115.3" width="38.9" height="85.1" fill="#b36b2c" stroke="#222222" stroke-width="0.8"/>
+<line x1="844.2" x2="844.2" y1="198.7" y2="202.1" stroke="#222222" stroke-width="1.2"/>
+<line x1="838.2" x2="850.2" y1="198.7" y2="198.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="838.2" x2="850.2" y1="202.1" y2="202.1" stroke="#222222" stroke-width="1.2"/>
+<text x="844.2" y="430" text-anchor="end" transform="rotate(-38 844.2 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Random</text>
+<rect x="894.2" y="115.3" width="38.9" height="29.2" fill="#28735a" stroke="#222222" stroke-width="0.8"/>
+<line x1="913.6" x2="913.6" y1="142.2" y2="147.0" stroke="#222222" stroke-width="1.2"/>
+<line x1="907.6" x2="919.6" y1="142.2" y2="142.2" stroke="#222222" stroke-width="1.2"/>
+<line x1="907.6" x2="919.6" y1="147.0" y2="147.0" stroke="#222222" stroke-width="1.2"/>
+<text x="913.6" y="430" text-anchor="end" transform="rotate(-38 913.6 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Late-resolving</text>
+<text x="483.7" y="242.5" text-anchor="middle" transform="rotate(-90 483.7 242.5)" font-family="Arial, sans-serif" font-size="13" fill="#222222">Mean S_traj</text>
+<text x="1201.7" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700">Beta(2,4)</text>
+<line x1="993.3" x2="1410.0" y1="390.0" y2="390.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="985.3" y="394.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.0334</text>
+<line x1="993.3" x2="1410.0" y1="316.2" y2="316.2" stroke="#d8d8d8" stroke-width="1"/>
+<text x="985.3" y="320.2" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.0245</text>
+<line x1="993.3" x2="1410.0" y1="242.5" y2="242.5" stroke="#d8d8d8" stroke-width="1"/>
+<text x="985.3" y="246.5" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.0155</text>
+<line x1="993.3" x2="1410.0" y1="168.8" y2="168.8" stroke="#d8d8d8" stroke-width="1"/>
+<text x="985.3" y="172.8" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">-0.0065</text>
+<line x1="993.3" x2="1410.0" y1="95.0" y2="95.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="985.3" y="99.0" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#333333">0.00248</text>
+<line x1="993.3" x2="1410.0" y1="115.3" y2="115.3" stroke="#555555" stroke-width="1.1"/>
+<line x1="993.3" x2="993.3" y1="95" y2="390" stroke="#333333" stroke-width="1"/>
+<line x1="993.3" x2="1410.0" y1="390" y2="390" stroke="#333333" stroke-width="1"/>
+<rect x="1008.6" y="115.3" width="38.9" height="0.0" fill="#2f6f8f" stroke="#222222" stroke-width="0.8"/>
+<line x1="1028.1" x2="1028.1" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="1022.1" x2="1034.1" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<line x1="1022.1" x2="1034.1" y1="115.3" y2="115.3" stroke="#222222" stroke-width="1.2"/>
+<text x="1028.1" y="430" text-anchor="end" transform="rotate(-38 1028.1 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Oracle</text>
+<rect x="1078.1" y="115.3" width="38.9" height="252.2" fill="#9f3a44" stroke="#222222" stroke-width="0.8"/>
+<line x1="1097.5" x2="1097.5" y1="365.4" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="1091.5" x2="1103.5" y1="365.4" y2="365.4" stroke="#222222" stroke-width="1.2"/>
+<line x1="1091.5" x2="1103.5" y1="369.7" y2="369.7" stroke="#222222" stroke-width="1.2"/>
+<text x="1097.5" y="430" text-anchor="end" transform="rotate(-38 1097.5 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Anti-oracle</text>
+<rect x="1147.5" y="115.3" width="38.9" height="21.6" fill="#6b7b3e" stroke="#222222" stroke-width="0.8"/>
+<line x1="1166.9" x2="1166.9" y1="134.7" y2="138.9" stroke="#222222" stroke-width="1.2"/>
+<line x1="1160.9" x2="1172.9" y1="134.7" y2="134.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="1160.9" x2="1172.9" y1="138.9" y2="138.9" stroke="#222222" stroke-width="1.2"/>
+<text x="1166.9" y="430" text-anchor="end" transform="rotate(-38 1166.9 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Base-rate</text>
+<rect x="1216.9" y="115.3" width="38.9" height="39.4" fill="#6f5f9f" stroke="#222222" stroke-width="0.8"/>
+<line x1="1236.4" x2="1236.4" y1="153.9" y2="155.7" stroke="#222222" stroke-width="1.2"/>
+<line x1="1230.4" x2="1242.4" y1="153.9" y2="153.9" stroke="#222222" stroke-width="1.2"/>
+<line x1="1230.4" x2="1242.4" y1="155.7" y2="155.7" stroke="#222222" stroke-width="1.2"/>
+<text x="1236.4" y="430" text-anchor="end" transform="rotate(-38 1236.4 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Knife-edge</text>
+<rect x="1286.4" y="115.3" width="38.9" height="78.9" fill="#b36b2c" stroke="#222222" stroke-width="0.8"/>
+<line x1="1305.8" x2="1305.8" y1="192.2" y2="196.4" stroke="#222222" stroke-width="1.2"/>
+<line x1="1299.8" x2="1311.8" y1="192.2" y2="192.2" stroke="#222222" stroke-width="1.2"/>
+<line x1="1299.8" x2="1311.8" y1="196.4" y2="196.4" stroke="#222222" stroke-width="1.2"/>
+<text x="1305.8" y="430" text-anchor="end" transform="rotate(-38 1305.8 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Random</text>
+<rect x="1355.8" y="115.3" width="38.9" height="18.7" fill="#28735a" stroke="#222222" stroke-width="0.8"/>
+<line x1="1375.3" x2="1375.3" y1="132.2" y2="136.0" stroke="#222222" stroke-width="1.2"/>
+<line x1="1369.3" x2="1381.3" y1="132.2" y2="132.2" stroke="#222222" stroke-width="1.2"/>
+<line x1="1369.3" x2="1381.3" y1="136.0" y2="136.0" stroke="#222222" stroke-width="1.2"/>
+<text x="1375.3" y="430" text-anchor="end" transform="rotate(-38 1375.3 430)" font-family="Arial, sans-serif" font-size="12" fill="#222222">Late-resolving</text>
+<text x="945.3" y="242.5" text-anchor="middle" transform="rotate(-90 945.3 242.5)" font-family="Arial, sans-serif" font-size="13" fill="#222222">Mean S_traj</text>
+</svg>
